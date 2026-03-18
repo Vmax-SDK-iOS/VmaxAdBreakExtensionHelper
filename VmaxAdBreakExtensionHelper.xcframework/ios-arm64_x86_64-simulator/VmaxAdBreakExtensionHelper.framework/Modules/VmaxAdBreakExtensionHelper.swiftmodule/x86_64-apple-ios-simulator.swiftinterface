@@ -1,0 +1,65 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.1.2 effective-5.10 (swiftlang-6.1.2.1.2 clang-1700.0.13.5)
+// swift-module-flags: -target x86_64-apple-ios13.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name VmaxAdBreakExtensionHelper
+// swift-module-flags-ignorable:  -interface-compiler-version 6.1.2
+import Foundation
+import Swift
+import UIKit
+import Vmax
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+public enum AdBreakRecurrence {
+  case once
+  case loop
+  public static func == (a: VmaxAdBreakExtensionHelper.AdBreakRecurrence, b: VmaxAdBreakExtensionHelper.AdBreakRecurrence) -> Swift.Bool
+  public func hash(into hasher: inout Swift.Hasher)
+  public var hashValue: Swift.Int {
+    get
+  }
+}
+@objc @_inheritsConvenienceInitializers public class VmaxAdBreakController : ObjectiveC.NSObject {
+  public var adBreakSetting: VmaxAdBreakExtensionHelper.VmaxAdBreakSetting?
+  public var adContainer: UIKit.UIView?
+  @objc override dynamic public init()
+  public func setVmaxAdBreakDelegate(vmaxAdBreakDelegate: any VmaxAdBreakExtensionHelper.VmaxAdBreakDelegate)
+  public func addBumperAdSpace(vmaxAdSpace: Vmax.VmaxAdSpace)
+  public func addAdSpace(vmaxAdSpace: Vmax.VmaxAdSpace)
+  public func pause()
+  public func resume()
+  public func close()
+  public func process()
+  public func startBreak()
+  public func endBreak()
+  @objc deinit
+}
+extension VmaxAdBreakExtensionHelper.VmaxAdBreakController : Vmax.VmaxAdEventDelegate {
+  public func onAdReady(vmaxAdSpace: Vmax.VmaxAdSpace)
+  public func onAdError(vmaxAdSpace: Vmax.VmaxAdSpace, vmaxError: Vmax.VmaxError)
+  public func onAdRender(vmaxAdSpace: Vmax.VmaxAdSpace)
+  public func onAdImpression(vmaxAdSpace: Vmax.VmaxAdSpace)
+  public func onAdRefresh(vmaxAdSpace: Vmax.VmaxAdSpace)
+  public func onAdClick(vmaxAdSpace: Vmax.VmaxAdSpace)
+  public func onAdClose(vmaxAdSpace: Vmax.VmaxAdSpace)
+}
+extension VmaxAdBreakExtensionHelper.VmaxAdBreakController : Vmax.VmaxMediaEvents {
+  public func onSkip<T>(info: T?)
+  public func onComplete<T>(info: T?)
+  public func onClick<T>(info: T?)
+  public func onClickComplete<T>(info: T?)
+}
+public protocol VmaxAdBreakDelegate : AnyObject {
+  func onStart(adBreakController: VmaxAdBreakExtensionHelper.VmaxAdBreakController)
+  func onEnd(adBreakController: VmaxAdBreakExtensionHelper.VmaxAdBreakController)
+  func onAbort(adBreakController: VmaxAdBreakExtensionHelper.VmaxAdBreakController, vmaxError: Vmax.VmaxError)
+}
+public class VmaxAdBreakSetting {
+  public init()
+  public var adBreakRecurrence: VmaxAdBreakExtensionHelper.AdBreakRecurrence
+  public var mediaLoadTimeOut: Swift.Int
+  public var disableAutoLoad: Swift.Bool
+  public var distinctAdConfiguration: Swift.String?
+  @objc deinit
+}
+extension VmaxAdBreakExtensionHelper.AdBreakRecurrence : Swift.Equatable {}
+extension VmaxAdBreakExtensionHelper.AdBreakRecurrence : Swift.Hashable {}

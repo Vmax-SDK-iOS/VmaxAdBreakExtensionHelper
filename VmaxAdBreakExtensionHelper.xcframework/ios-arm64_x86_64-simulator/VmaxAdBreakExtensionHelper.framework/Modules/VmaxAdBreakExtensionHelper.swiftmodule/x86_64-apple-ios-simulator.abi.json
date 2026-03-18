@@ -1,0 +1,1838 @@
+{
+  "ABIRoot": {
+    "kind": "Root",
+    "name": "VmaxAdBreakExtensionHelper",
+    "printedName": "VmaxAdBreakExtensionHelper",
+    "children": [
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "VmaxAdBreakExtensionHelper",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Vmax",
+        "printedName": "Vmax",
+        "declKind": "Import",
+        "moduleName": "VmaxAdBreakExtensionHelper"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "AdBreakRecurrence",
+        "printedName": "AdBreakRecurrence",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "once",
+            "printedName": "once",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(VmaxAdBreakExtensionHelper.AdBreakRecurrence.Type) -> VmaxAdBreakExtensionHelper.AdBreakRecurrence",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "AdBreakRecurrence",
+                    "printedName": "VmaxAdBreakExtensionHelper.AdBreakRecurrence",
+                    "usr": "s:26VmaxAdBreakExtensionHelper0bC10RecurrenceO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "VmaxAdBreakExtensionHelper.AdBreakRecurrence.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "AdBreakRecurrence",
+                        "printedName": "VmaxAdBreakExtensionHelper.AdBreakRecurrence",
+                        "usr": "s:26VmaxAdBreakExtensionHelper0bC10RecurrenceO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:26VmaxAdBreakExtensionHelper0bC10RecurrenceO4onceyA2CmF",
+            "mangledName": "$s26VmaxAdBreakExtensionHelper0bC10RecurrenceO4onceyA2CmF",
+            "moduleName": "VmaxAdBreakExtensionHelper"
+          },
+          {
+            "kind": "Var",
+            "name": "loop",
+            "printedName": "loop",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(VmaxAdBreakExtensionHelper.AdBreakRecurrence.Type) -> VmaxAdBreakExtensionHelper.AdBreakRecurrence",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "AdBreakRecurrence",
+                    "printedName": "VmaxAdBreakExtensionHelper.AdBreakRecurrence",
+                    "usr": "s:26VmaxAdBreakExtensionHelper0bC10RecurrenceO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "VmaxAdBreakExtensionHelper.AdBreakRecurrence.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "AdBreakRecurrence",
+                        "printedName": "VmaxAdBreakExtensionHelper.AdBreakRecurrence",
+                        "usr": "s:26VmaxAdBreakExtensionHelper0bC10RecurrenceO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:26VmaxAdBreakExtensionHelper0bC10RecurrenceO4loopyA2CmF",
+            "mangledName": "$s26VmaxAdBreakExtensionHelper0bC10RecurrenceO4loopyA2CmF",
+            "moduleName": "VmaxAdBreakExtensionHelper"
+          },
+          {
+            "kind": "Function",
+            "name": "==",
+            "printedName": "==(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "AdBreakRecurrence",
+                "printedName": "VmaxAdBreakExtensionHelper.AdBreakRecurrence",
+                "usr": "s:26VmaxAdBreakExtensionHelper0bC10RecurrenceO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "AdBreakRecurrence",
+                "printedName": "VmaxAdBreakExtensionHelper.AdBreakRecurrence",
+                "usr": "s:26VmaxAdBreakExtensionHelper0bC10RecurrenceO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:26VmaxAdBreakExtensionHelper0bC10RecurrenceO2eeoiySbAC_ACtFZ",
+            "mangledName": "$s26VmaxAdBreakExtensionHelper0bC10RecurrenceO2eeoiySbAC_ACtFZ",
+            "moduleName": "VmaxAdBreakExtensionHelper",
+            "static": true,
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Var",
+            "name": "hashValue",
+            "printedName": "hashValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:26VmaxAdBreakExtensionHelper0bC10RecurrenceO9hashValueSivp",
+            "mangledName": "$s26VmaxAdBreakExtensionHelper0bC10RecurrenceO9hashValueSivp",
+            "moduleName": "VmaxAdBreakExtensionHelper",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:26VmaxAdBreakExtensionHelper0bC10RecurrenceO9hashValueSivg",
+                "mangledName": "$s26VmaxAdBreakExtensionHelper0bC10RecurrenceO9hashValueSivg",
+                "moduleName": "VmaxAdBreakExtensionHelper",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "hash",
+            "printedName": "hash(into:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Hasher",
+                "printedName": "Swift.Hasher",
+                "paramValueOwnership": "InOut",
+                "usr": "s:s6HasherV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:26VmaxAdBreakExtensionHelper0bC10RecurrenceO4hash4intoys6HasherVz_tF",
+            "mangledName": "$s26VmaxAdBreakExtensionHelper0bC10RecurrenceO4hash4intoys6HasherVz_tF",
+            "moduleName": "VmaxAdBreakExtensionHelper",
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:26VmaxAdBreakExtensionHelper0bC10RecurrenceO",
+        "mangledName": "$s26VmaxAdBreakExtensionHelper0bC10RecurrenceO",
+        "moduleName": "VmaxAdBreakExtensionHelper",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "VmaxAdBreakExtensionHelper",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Vmax",
+        "printedName": "Vmax",
+        "declKind": "Import",
+        "moduleName": "VmaxAdBreakExtensionHelper"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "VmaxAdBreakController",
+        "printedName": "VmaxAdBreakController",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "adBreakSetting",
+            "printedName": "adBreakSetting",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "VmaxAdBreakExtensionHelper.VmaxAdBreakSetting?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "VmaxAdBreakSetting",
+                    "printedName": "VmaxAdBreakExtensionHelper.VmaxAdBreakSetting",
+                    "usr": "s:26VmaxAdBreakExtensionHelper0abC7SettingC"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:26VmaxAdBreakExtensionHelper0abC10ControllerC02adC7SettingAA0abcH0CSgvp",
+            "mangledName": "$s26VmaxAdBreakExtensionHelper0abC10ControllerC02adC7SettingAA0abcH0CSgvp",
+            "moduleName": "VmaxAdBreakExtensionHelper",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "VmaxAdBreakExtensionHelper.VmaxAdBreakSetting?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "VmaxAdBreakSetting",
+                        "printedName": "VmaxAdBreakExtensionHelper.VmaxAdBreakSetting",
+                        "usr": "s:26VmaxAdBreakExtensionHelper0abC7SettingC"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:26VmaxAdBreakExtensionHelper0abC10ControllerC02adC7SettingAA0abcH0CSgvg",
+                "mangledName": "$s26VmaxAdBreakExtensionHelper0abC10ControllerC02adC7SettingAA0abcH0CSgvg",
+                "moduleName": "VmaxAdBreakExtensionHelper",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "VmaxAdBreakExtensionHelper.VmaxAdBreakSetting?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "VmaxAdBreakSetting",
+                        "printedName": "VmaxAdBreakExtensionHelper.VmaxAdBreakSetting",
+                        "usr": "s:26VmaxAdBreakExtensionHelper0abC7SettingC"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:26VmaxAdBreakExtensionHelper0abC10ControllerC02adC7SettingAA0abcH0CSgvs",
+                "mangledName": "$s26VmaxAdBreakExtensionHelper0abC10ControllerC02adC7SettingAA0abcH0CSgvs",
+                "moduleName": "VmaxAdBreakExtensionHelper",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:26VmaxAdBreakExtensionHelper0abC10ControllerC02adC7SettingAA0abcH0CSgvM",
+                "mangledName": "$s26VmaxAdBreakExtensionHelper0abC10ControllerC02adC7SettingAA0abcH0CSgvM",
+                "moduleName": "VmaxAdBreakExtensionHelper",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "adContainer",
+            "printedName": "adContainer",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "UIKit.UIView?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIView",
+                    "printedName": "UIKit.UIView",
+                    "usr": "c:objc(cs)UIView"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:26VmaxAdBreakExtensionHelper0abC10ControllerC11adContainerSo6UIViewCSgvp",
+            "mangledName": "$s26VmaxAdBreakExtensionHelper0abC10ControllerC11adContainerSo6UIViewCSgvp",
+            "moduleName": "VmaxAdBreakExtensionHelper",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "UIKit.UIView?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "UIView",
+                        "printedName": "UIKit.UIView",
+                        "usr": "c:objc(cs)UIView"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:26VmaxAdBreakExtensionHelper0abC10ControllerC11adContainerSo6UIViewCSgvg",
+                "mangledName": "$s26VmaxAdBreakExtensionHelper0abC10ControllerC11adContainerSo6UIViewCSgvg",
+                "moduleName": "VmaxAdBreakExtensionHelper",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "UIKit.UIView?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "UIView",
+                        "printedName": "UIKit.UIView",
+                        "usr": "c:objc(cs)UIView"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:26VmaxAdBreakExtensionHelper0abC10ControllerC11adContainerSo6UIViewCSgvs",
+                "mangledName": "$s26VmaxAdBreakExtensionHelper0abC10ControllerC11adContainerSo6UIViewCSgvs",
+                "moduleName": "VmaxAdBreakExtensionHelper",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:26VmaxAdBreakExtensionHelper0abC10ControllerC11adContainerSo6UIViewCSgvM",
+                "mangledName": "$s26VmaxAdBreakExtensionHelper0abC10ControllerC11adContainerSo6UIViewCSgvM",
+                "moduleName": "VmaxAdBreakExtensionHelper",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "VmaxAdBreakController",
+                "printedName": "VmaxAdBreakExtensionHelper.VmaxAdBreakController",
+                "usr": "c:@M@VmaxAdBreakExtensionHelper@objc(cs)VmaxAdBreakController"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@VmaxAdBreakExtensionHelper@objc(cs)VmaxAdBreakController(im)init",
+            "mangledName": "$s26VmaxAdBreakExtensionHelper0abC10ControllerCACycfc",
+            "moduleName": "VmaxAdBreakExtensionHelper",
+            "overriding": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "setVmaxAdBreakDelegate",
+            "printedName": "setVmaxAdBreakDelegate(vmaxAdBreakDelegate:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "VmaxAdBreakDelegate",
+                "printedName": "any VmaxAdBreakExtensionHelper.VmaxAdBreakDelegate",
+                "usr": "s:26VmaxAdBreakExtensionHelper0abC8DelegateP"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:26VmaxAdBreakExtensionHelper0abC10ControllerC03setabC8Delegate04vmaxbcH0yAA0abcH0_p_tF",
+            "mangledName": "$s26VmaxAdBreakExtensionHelper0abC10ControllerC03setabC8Delegate04vmaxbcH0yAA0abcH0_p_tF",
+            "moduleName": "VmaxAdBreakExtensionHelper",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "addBumperAdSpace",
+            "printedName": "addBumperAdSpace(vmaxAdSpace:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "VmaxAdSpace",
+                "printedName": "Vmax.VmaxAdSpace",
+                "usr": "s:4Vmax0A7AdSpaceC"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:26VmaxAdBreakExtensionHelper0abC10ControllerC09addBumperB5Space04vmaxbI0y0A00abI0C_tF",
+            "mangledName": "$s26VmaxAdBreakExtensionHelper0abC10ControllerC09addBumperB5Space04vmaxbI0y0A00abI0C_tF",
+            "moduleName": "VmaxAdBreakExtensionHelper",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "addAdSpace",
+            "printedName": "addAdSpace(vmaxAdSpace:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "VmaxAdSpace",
+                "printedName": "Vmax.VmaxAdSpace",
+                "usr": "s:4Vmax0A7AdSpaceC"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:26VmaxAdBreakExtensionHelper0abC10ControllerC03addB5Space04vmaxbH0y0A00abH0C_tF",
+            "mangledName": "$s26VmaxAdBreakExtensionHelper0abC10ControllerC03addB5Space04vmaxbH0y0A00abH0C_tF",
+            "moduleName": "VmaxAdBreakExtensionHelper",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "pause",
+            "printedName": "pause()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:26VmaxAdBreakExtensionHelper0abC10ControllerC5pauseyyF",
+            "mangledName": "$s26VmaxAdBreakExtensionHelper0abC10ControllerC5pauseyyF",
+            "moduleName": "VmaxAdBreakExtensionHelper",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "resume",
+            "printedName": "resume()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:26VmaxAdBreakExtensionHelper0abC10ControllerC6resumeyyF",
+            "mangledName": "$s26VmaxAdBreakExtensionHelper0abC10ControllerC6resumeyyF",
+            "moduleName": "VmaxAdBreakExtensionHelper",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "close",
+            "printedName": "close()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:26VmaxAdBreakExtensionHelper0abC10ControllerC5closeyyF",
+            "mangledName": "$s26VmaxAdBreakExtensionHelper0abC10ControllerC5closeyyF",
+            "moduleName": "VmaxAdBreakExtensionHelper",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "process",
+            "printedName": "process()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:26VmaxAdBreakExtensionHelper0abC10ControllerC7processyyF",
+            "mangledName": "$s26VmaxAdBreakExtensionHelper0abC10ControllerC7processyyF",
+            "moduleName": "VmaxAdBreakExtensionHelper",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "startBreak",
+            "printedName": "startBreak()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:26VmaxAdBreakExtensionHelper0abC10ControllerC05startC0yyF",
+            "mangledName": "$s26VmaxAdBreakExtensionHelper0abC10ControllerC05startC0yyF",
+            "moduleName": "VmaxAdBreakExtensionHelper",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "endBreak",
+            "printedName": "endBreak()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:26VmaxAdBreakExtensionHelper0abC10ControllerC03endC0yyF",
+            "mangledName": "$s26VmaxAdBreakExtensionHelper0abC10ControllerC03endC0yyF",
+            "moduleName": "VmaxAdBreakExtensionHelper",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "onAdReady",
+            "printedName": "onAdReady(vmaxAdSpace:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "VmaxAdSpace",
+                "printedName": "Vmax.VmaxAdSpace",
+                "usr": "s:4Vmax0A7AdSpaceC"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:26VmaxAdBreakExtensionHelper0abC10ControllerC02onB5Ready04vmaxB5Spacey0A00abJ0C_tF",
+            "mangledName": "$s26VmaxAdBreakExtensionHelper0abC10ControllerC02onB5Ready04vmaxB5Spacey0A00abJ0C_tF",
+            "moduleName": "VmaxAdBreakExtensionHelper",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "onAdError",
+            "printedName": "onAdError(vmaxAdSpace:vmaxError:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "VmaxAdSpace",
+                "printedName": "Vmax.VmaxAdSpace",
+                "usr": "s:4Vmax0A7AdSpaceC"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "VmaxError",
+                "printedName": "Vmax.VmaxError",
+                "usr": "s:4Vmax0A5ErrorC"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:26VmaxAdBreakExtensionHelper0abC10ControllerC02onB5Error04vmaxB5Space0iH0y0A00abJ0C_AG0aH0CtF",
+            "mangledName": "$s26VmaxAdBreakExtensionHelper0abC10ControllerC02onB5Error04vmaxB5Space0iH0y0A00abJ0C_AG0aH0CtF",
+            "moduleName": "VmaxAdBreakExtensionHelper",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "onAdRender",
+            "printedName": "onAdRender(vmaxAdSpace:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "VmaxAdSpace",
+                "printedName": "Vmax.VmaxAdSpace",
+                "usr": "s:4Vmax0A7AdSpaceC"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:26VmaxAdBreakExtensionHelper0abC10ControllerC02onB6Render04vmaxB5Spacey0A00abJ0C_tF",
+            "mangledName": "$s26VmaxAdBreakExtensionHelper0abC10ControllerC02onB6Render04vmaxB5Spacey0A00abJ0C_tF",
+            "moduleName": "VmaxAdBreakExtensionHelper",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "onAdImpression",
+            "printedName": "onAdImpression(vmaxAdSpace:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "VmaxAdSpace",
+                "printedName": "Vmax.VmaxAdSpace",
+                "usr": "s:4Vmax0A7AdSpaceC"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:26VmaxAdBreakExtensionHelper0abC10ControllerC02onB10Impression04vmaxB5Spacey0A00abJ0C_tF",
+            "mangledName": "$s26VmaxAdBreakExtensionHelper0abC10ControllerC02onB10Impression04vmaxB5Spacey0A00abJ0C_tF",
+            "moduleName": "VmaxAdBreakExtensionHelper",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "onAdRefresh",
+            "printedName": "onAdRefresh(vmaxAdSpace:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "VmaxAdSpace",
+                "printedName": "Vmax.VmaxAdSpace",
+                "usr": "s:4Vmax0A7AdSpaceC"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:26VmaxAdBreakExtensionHelper0abC10ControllerC02onB7Refresh04vmaxB5Spacey0A00abJ0C_tF",
+            "mangledName": "$s26VmaxAdBreakExtensionHelper0abC10ControllerC02onB7Refresh04vmaxB5Spacey0A00abJ0C_tF",
+            "moduleName": "VmaxAdBreakExtensionHelper",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "onAdClick",
+            "printedName": "onAdClick(vmaxAdSpace:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "VmaxAdSpace",
+                "printedName": "Vmax.VmaxAdSpace",
+                "usr": "s:4Vmax0A7AdSpaceC"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:26VmaxAdBreakExtensionHelper0abC10ControllerC02onB5Click04vmaxB5Spacey0A00abJ0C_tF",
+            "mangledName": "$s26VmaxAdBreakExtensionHelper0abC10ControllerC02onB5Click04vmaxB5Spacey0A00abJ0C_tF",
+            "moduleName": "VmaxAdBreakExtensionHelper",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "onAdClose",
+            "printedName": "onAdClose(vmaxAdSpace:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "VmaxAdSpace",
+                "printedName": "Vmax.VmaxAdSpace",
+                "usr": "s:4Vmax0A7AdSpaceC"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:26VmaxAdBreakExtensionHelper0abC10ControllerC02onB5Close04vmaxB5Spacey0A00abJ0C_tF",
+            "mangledName": "$s26VmaxAdBreakExtensionHelper0abC10ControllerC02onB5Close04vmaxB5Spacey0A00abJ0C_tF",
+            "moduleName": "VmaxAdBreakExtensionHelper",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "onSkip",
+            "printedName": "onSkip(info:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "τ_0_0?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_0_0"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:26VmaxAdBreakExtensionHelper0abC10ControllerC6onSkip4infoyxSg_tlF",
+            "mangledName": "$s26VmaxAdBreakExtensionHelper0abC10ControllerC6onSkip4infoyxSg_tlF",
+            "moduleName": "VmaxAdBreakExtensionHelper",
+            "genericSig": "<τ_0_0>",
+            "sugared_genericSig": "<T>",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "onComplete",
+            "printedName": "onComplete(info:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "τ_0_0?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_0_0"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:26VmaxAdBreakExtensionHelper0abC10ControllerC10onComplete4infoyxSg_tlF",
+            "mangledName": "$s26VmaxAdBreakExtensionHelper0abC10ControllerC10onComplete4infoyxSg_tlF",
+            "moduleName": "VmaxAdBreakExtensionHelper",
+            "genericSig": "<τ_0_0>",
+            "sugared_genericSig": "<T>",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "onClick",
+            "printedName": "onClick(info:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "τ_0_0?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_0_0"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:26VmaxAdBreakExtensionHelper0abC10ControllerC7onClick4infoyxSg_tlF",
+            "mangledName": "$s26VmaxAdBreakExtensionHelper0abC10ControllerC7onClick4infoyxSg_tlF",
+            "moduleName": "VmaxAdBreakExtensionHelper",
+            "genericSig": "<τ_0_0>",
+            "sugared_genericSig": "<T>",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "onClickComplete",
+            "printedName": "onClickComplete(info:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "τ_0_0?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_0_0"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:26VmaxAdBreakExtensionHelper0abC10ControllerC15onClickComplete4infoyxSg_tlF",
+            "mangledName": "$s26VmaxAdBreakExtensionHelper0abC10ControllerC15onClickComplete4infoyxSg_tlF",
+            "moduleName": "VmaxAdBreakExtensionHelper",
+            "genericSig": "<τ_0_0>",
+            "sugared_genericSig": "<T>",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@VmaxAdBreakExtensionHelper@objc(cs)VmaxAdBreakController",
+        "mangledName": "$s26VmaxAdBreakExtensionHelper0abC10ControllerC",
+        "moduleName": "VmaxAdBreakExtensionHelper",
+        "declAttributes": [
+          "AccessControl",
+          "ObjC"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "VmaxAdEventDelegate",
+            "printedName": "VmaxAdEventDelegate",
+            "usr": "s:4Vmax0A15AdEventDelegateP",
+            "mangledName": "$s4Vmax0A15AdEventDelegateP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "VmaxMediaEvents",
+            "printedName": "VmaxMediaEvents",
+            "usr": "s:4Vmax0A11MediaEventsP",
+            "mangledName": "$s4Vmax0A11MediaEventsP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "VmaxAdBreakExtensionHelper",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Vmax",
+        "printedName": "Vmax",
+        "declKind": "Import",
+        "moduleName": "VmaxAdBreakExtensionHelper"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "VmaxAdBreakDelegate",
+        "printedName": "VmaxAdBreakDelegate",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "onStart",
+            "printedName": "onStart(adBreakController:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "VmaxAdBreakController",
+                "printedName": "VmaxAdBreakExtensionHelper.VmaxAdBreakController",
+                "usr": "c:@M@VmaxAdBreakExtensionHelper@objc(cs)VmaxAdBreakController"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:26VmaxAdBreakExtensionHelper0abC8DelegateP7onStart02adC10ControlleryAA0abcJ0C_tF",
+            "mangledName": "$s26VmaxAdBreakExtensionHelper0abC8DelegateP7onStart02adC10ControlleryAA0abcJ0C_tF",
+            "moduleName": "VmaxAdBreakExtensionHelper",
+            "genericSig": "<τ_0_0 where τ_0_0 : VmaxAdBreakExtensionHelper.VmaxAdBreakDelegate>",
+            "sugared_genericSig": "<Self where Self : VmaxAdBreakExtensionHelper.VmaxAdBreakDelegate>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "onEnd",
+            "printedName": "onEnd(adBreakController:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "VmaxAdBreakController",
+                "printedName": "VmaxAdBreakExtensionHelper.VmaxAdBreakController",
+                "usr": "c:@M@VmaxAdBreakExtensionHelper@objc(cs)VmaxAdBreakController"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:26VmaxAdBreakExtensionHelper0abC8DelegateP5onEnd02adC10ControlleryAA0abcJ0C_tF",
+            "mangledName": "$s26VmaxAdBreakExtensionHelper0abC8DelegateP5onEnd02adC10ControlleryAA0abcJ0C_tF",
+            "moduleName": "VmaxAdBreakExtensionHelper",
+            "genericSig": "<τ_0_0 where τ_0_0 : VmaxAdBreakExtensionHelper.VmaxAdBreakDelegate>",
+            "sugared_genericSig": "<Self where Self : VmaxAdBreakExtensionHelper.VmaxAdBreakDelegate>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "onAbort",
+            "printedName": "onAbort(adBreakController:vmaxError:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "VmaxAdBreakController",
+                "printedName": "VmaxAdBreakExtensionHelper.VmaxAdBreakController",
+                "usr": "c:@M@VmaxAdBreakExtensionHelper@objc(cs)VmaxAdBreakController"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "VmaxError",
+                "printedName": "Vmax.VmaxError",
+                "usr": "s:4Vmax0A5ErrorC"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:26VmaxAdBreakExtensionHelper0abC8DelegateP7onAbort02adC10Controller9vmaxErroryAA0abcJ0C_0A00aL0CtF",
+            "mangledName": "$s26VmaxAdBreakExtensionHelper0abC8DelegateP7onAbort02adC10Controller9vmaxErroryAA0abcJ0C_0A00aL0CtF",
+            "moduleName": "VmaxAdBreakExtensionHelper",
+            "genericSig": "<τ_0_0 where τ_0_0 : VmaxAdBreakExtensionHelper.VmaxAdBreakDelegate>",
+            "sugared_genericSig": "<Self where Self : VmaxAdBreakExtensionHelper.VmaxAdBreakDelegate>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Protocol",
+        "usr": "s:26VmaxAdBreakExtensionHelper0abC8DelegateP",
+        "mangledName": "$s26VmaxAdBreakExtensionHelper0abC8DelegateP",
+        "moduleName": "VmaxAdBreakExtensionHelper",
+        "genericSig": "<τ_0_0 : AnyObject>",
+        "sugared_genericSig": "<Self : AnyObject>",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "VmaxAdBreakExtensionHelper",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Vmax",
+        "printedName": "Vmax",
+        "declKind": "Import",
+        "moduleName": "VmaxAdBreakExtensionHelper"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "VmaxAdBreakSetting",
+        "printedName": "VmaxAdBreakSetting",
+        "children": [
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "VmaxAdBreakSetting",
+                "printedName": "VmaxAdBreakExtensionHelper.VmaxAdBreakSetting",
+                "usr": "s:26VmaxAdBreakExtensionHelper0abC7SettingC"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:26VmaxAdBreakExtensionHelper0abC7SettingCACycfc",
+            "mangledName": "$s26VmaxAdBreakExtensionHelper0abC7SettingCACycfc",
+            "moduleName": "VmaxAdBreakExtensionHelper",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "adBreakRecurrence",
+            "printedName": "adBreakRecurrence",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "AdBreakRecurrence",
+                "printedName": "VmaxAdBreakExtensionHelper.AdBreakRecurrence",
+                "usr": "s:26VmaxAdBreakExtensionHelper0bC10RecurrenceO"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:26VmaxAdBreakExtensionHelper0abC7SettingC02adC10RecurrenceAA0bcH0Ovp",
+            "mangledName": "$s26VmaxAdBreakExtensionHelper0abC7SettingC02adC10RecurrenceAA0bcH0Ovp",
+            "moduleName": "VmaxAdBreakExtensionHelper",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "AdBreakRecurrence",
+                    "printedName": "VmaxAdBreakExtensionHelper.AdBreakRecurrence",
+                    "usr": "s:26VmaxAdBreakExtensionHelper0bC10RecurrenceO"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:26VmaxAdBreakExtensionHelper0abC7SettingC02adC10RecurrenceAA0bcH0Ovg",
+                "mangledName": "$s26VmaxAdBreakExtensionHelper0abC7SettingC02adC10RecurrenceAA0bcH0Ovg",
+                "moduleName": "VmaxAdBreakExtensionHelper",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "AdBreakRecurrence",
+                    "printedName": "VmaxAdBreakExtensionHelper.AdBreakRecurrence",
+                    "usr": "s:26VmaxAdBreakExtensionHelper0bC10RecurrenceO"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:26VmaxAdBreakExtensionHelper0abC7SettingC02adC10RecurrenceAA0bcH0Ovs",
+                "mangledName": "$s26VmaxAdBreakExtensionHelper0abC7SettingC02adC10RecurrenceAA0bcH0Ovs",
+                "moduleName": "VmaxAdBreakExtensionHelper",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:26VmaxAdBreakExtensionHelper0abC7SettingC02adC10RecurrenceAA0bcH0OvM",
+                "mangledName": "$s26VmaxAdBreakExtensionHelper0abC7SettingC02adC10RecurrenceAA0bcH0OvM",
+                "moduleName": "VmaxAdBreakExtensionHelper",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "mediaLoadTimeOut",
+            "printedName": "mediaLoadTimeOut",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:26VmaxAdBreakExtensionHelper0abC7SettingC16mediaLoadTimeOutSivp",
+            "mangledName": "$s26VmaxAdBreakExtensionHelper0abC7SettingC16mediaLoadTimeOutSivp",
+            "moduleName": "VmaxAdBreakExtensionHelper",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:26VmaxAdBreakExtensionHelper0abC7SettingC16mediaLoadTimeOutSivg",
+                "mangledName": "$s26VmaxAdBreakExtensionHelper0abC7SettingC16mediaLoadTimeOutSivg",
+                "moduleName": "VmaxAdBreakExtensionHelper",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:26VmaxAdBreakExtensionHelper0abC7SettingC16mediaLoadTimeOutSivs",
+                "mangledName": "$s26VmaxAdBreakExtensionHelper0abC7SettingC16mediaLoadTimeOutSivs",
+                "moduleName": "VmaxAdBreakExtensionHelper",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:26VmaxAdBreakExtensionHelper0abC7SettingC16mediaLoadTimeOutSivM",
+                "mangledName": "$s26VmaxAdBreakExtensionHelper0abC7SettingC16mediaLoadTimeOutSivM",
+                "moduleName": "VmaxAdBreakExtensionHelper",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "disableAutoLoad",
+            "printedName": "disableAutoLoad",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:26VmaxAdBreakExtensionHelper0abC7SettingC15disableAutoLoadSbvp",
+            "mangledName": "$s26VmaxAdBreakExtensionHelper0abC7SettingC15disableAutoLoadSbvp",
+            "moduleName": "VmaxAdBreakExtensionHelper",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:26VmaxAdBreakExtensionHelper0abC7SettingC15disableAutoLoadSbvg",
+                "mangledName": "$s26VmaxAdBreakExtensionHelper0abC7SettingC15disableAutoLoadSbvg",
+                "moduleName": "VmaxAdBreakExtensionHelper",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:26VmaxAdBreakExtensionHelper0abC7SettingC15disableAutoLoadSbvs",
+                "mangledName": "$s26VmaxAdBreakExtensionHelper0abC7SettingC15disableAutoLoadSbvs",
+                "moduleName": "VmaxAdBreakExtensionHelper",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:26VmaxAdBreakExtensionHelper0abC7SettingC15disableAutoLoadSbvM",
+                "mangledName": "$s26VmaxAdBreakExtensionHelper0abC7SettingC15disableAutoLoadSbvM",
+                "moduleName": "VmaxAdBreakExtensionHelper",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "distinctAdConfiguration",
+            "printedName": "distinctAdConfiguration",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:26VmaxAdBreakExtensionHelper0abC7SettingC08distinctB13ConfigurationSSSgvp",
+            "mangledName": "$s26VmaxAdBreakExtensionHelper0abC7SettingC08distinctB13ConfigurationSSSgvp",
+            "moduleName": "VmaxAdBreakExtensionHelper",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:26VmaxAdBreakExtensionHelper0abC7SettingC08distinctB13ConfigurationSSSgvg",
+                "mangledName": "$s26VmaxAdBreakExtensionHelper0abC7SettingC08distinctB13ConfigurationSSSgvg",
+                "moduleName": "VmaxAdBreakExtensionHelper",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:26VmaxAdBreakExtensionHelper0abC7SettingC08distinctB13ConfigurationSSSgvs",
+                "mangledName": "$s26VmaxAdBreakExtensionHelper0abC7SettingC08distinctB13ConfigurationSSSgvs",
+                "moduleName": "VmaxAdBreakExtensionHelper",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:26VmaxAdBreakExtensionHelper0abC7SettingC08distinctB13ConfigurationSSSgvM",
+                "mangledName": "$s26VmaxAdBreakExtensionHelper0abC7SettingC08distinctB13ConfigurationSSSgvM",
+                "moduleName": "VmaxAdBreakExtensionHelper",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:26VmaxAdBreakExtensionHelper0abC7SettingC",
+        "mangledName": "$s26VmaxAdBreakExtensionHelper0abC7SettingC",
+        "moduleName": "VmaxAdBreakExtensionHelper",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      }
+    ],
+    "json_format_version": 8
+  },
+  "ConstValues": [
+    {
+      "filePath": "\/Users\/admin_vserv\/VservWorkspace\/Vserv_Git\/vmaxng-helper-ios-adbreak-extension\/VmaxAdBreakExtensionHelper\/VmaxAdBreakExtensionHelper\/Source\/VmaxAdBreakController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1131,
+      "length": 1,
+      "value": "8"
+    },
+    {
+      "filePath": "\/Users\/admin_vserv\/VservWorkspace\/Vserv_Git\/vmaxng-helper-ios-adbreak-extension\/VmaxAdBreakExtensionHelper\/VmaxAdBreakExtensionHelper\/Source\/VmaxAdBreakController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1162,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/admin_vserv\/VservWorkspace\/Vserv_Git\/vmaxng-helper-ios-adbreak-extension\/VmaxAdBreakExtensionHelper\/VmaxAdBreakExtensionHelper\/Source\/VmaxAdBreakController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1203,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/admin_vserv\/VservWorkspace\/Vserv_Git\/vmaxng-helper-ios-adbreak-extension\/VmaxAdBreakExtensionHelper\/VmaxAdBreakExtensionHelper\/Source\/VmaxAdBreakController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1236,
+      "length": 2,
+      "value": "-1"
+    },
+    {
+      "filePath": "\/Users\/admin_vserv\/VservWorkspace\/Vserv_Git\/vmaxng-helper-ios-adbreak-extension\/VmaxAdBreakExtensionHelper\/VmaxAdBreakExtensionHelper\/Source\/VmaxAdBreakController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1269,
+      "length": 2,
+      "value": "-1"
+    },
+    {
+      "filePath": "\/Users\/admin_vserv\/VservWorkspace\/Vserv_Git\/vmaxng-helper-ios-adbreak-extension\/VmaxAdBreakExtensionHelper\/VmaxAdBreakExtensionHelper\/Source\/VmaxAdBreakController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1309,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/admin_vserv\/VservWorkspace\/Vserv_Git\/vmaxng-helper-ios-adbreak-extension\/VmaxAdBreakExtensionHelper\/VmaxAdBreakExtensionHelper\/Source\/VmaxAdBreakController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1345,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/admin_vserv\/VservWorkspace\/Vserv_Git\/vmaxng-helper-ios-adbreak-extension\/VmaxAdBreakExtensionHelper\/VmaxAdBreakExtensionHelper\/Source\/VmaxAdBreakController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1401,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/admin_vserv\/VservWorkspace\/Vserv_Git\/vmaxng-helper-ios-adbreak-extension\/VmaxAdBreakExtensionHelper\/VmaxAdBreakExtensionHelper\/Source\/VmaxAdBreakController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1445,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/admin_vserv\/VservWorkspace\/Vserv_Git\/vmaxng-helper-ios-adbreak-extension\/VmaxAdBreakExtensionHelper\/VmaxAdBreakExtensionHelper\/Source\/VmaxAdBreakController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1502,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/admin_vserv\/VservWorkspace\/Vserv_Git\/vmaxng-helper-ios-adbreak-extension\/VmaxAdBreakExtensionHelper\/VmaxAdBreakExtensionHelper\/Source\/VmaxAdBreakController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 17219,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/admin_vserv\/VservWorkspace\/Vserv_Git\/vmaxng-helper-ios-adbreak-extension\/VmaxAdBreakExtensionHelper\/VmaxAdBreakExtensionHelper\/Source\/VmaxAdBreakController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 19165,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/admin_vserv\/VservWorkspace\/Vserv_Git\/vmaxng-helper-ios-adbreak-extension\/VmaxAdBreakExtensionHelper\/VmaxAdBreakExtensionHelper\/Source\/VmaxAdBreakSetting.swift",
+      "kind": "IntegerLiteral",
+      "offset": 442,
+      "length": 1,
+      "value": "8"
+    },
+    {
+      "filePath": "\/Users\/admin_vserv\/VservWorkspace\/Vserv_Git\/vmaxng-helper-ios-adbreak-extension\/VmaxAdBreakExtensionHelper\/VmaxAdBreakExtensionHelper\/Source\/VmaxAdBreakSetting.swift",
+      "kind": "BooleanLiteral",
+      "offset": 510,
+      "length": 5,
+      "value": "false"
+    }
+  ]
+}
